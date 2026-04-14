@@ -1,0 +1,17 @@
+1) Output
+Nodes at distance 0: 1
+Nodes at distance 1: 2 3
+Nodes at distance 2: 4 5 6 7
+Nodes at distance 3:
+
+
+2) Output
+Fetching Bitcoin price from CoinGecko API...
+API Response: {"bitcoin":{"usd":74524,"inr":6935259,"eur":63131}}
+Bitcoin price in INR (number): 6935259
+Bitcoin price in INR (words)  : Sixty Nine Lakh Thirty Five Thousand Two Hundred and Fifty Nine
+
+Process finished with exit code 0
+
+3) output
+Orchard sizes: 5, 3
